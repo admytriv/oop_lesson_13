@@ -12,6 +12,7 @@ const command_1 = require("./command");
 const characters_1 = require("./commands/characters");
 const text_1 = require("./commands/text");
 const facade_1 = require("./facade");
+const character_catalog_1 = require("../core/character-catalog");
 const catalog_1 = require("./commands/catalog");
 function startupMode(args) {
     const req = (0, command_1.parse)(['program', ...args], ['text', 'chars']);
@@ -26,7 +27,7 @@ function configure(mode, cli, repository, catalog, imageBase) {
             .useStrategy(new facade_1.CommandStrategy(reg => (0, persistence_1.registerPersistence)(reg, mode, session, repository)));
     }
     else {
-        const session = new characters_1.CharacterSession(), index = new catalog_1.CatalogIndex(catalog);
+        const session = new characters_1.CharacterSession(), index = new character_catalog_1.CharacterCatalogService(catalog);
         cli.useStrategy(new facade_1.CommandStrategy(reg => (0, characters_1.registerCharacterActions)(reg, session)))
             .useStrategy(new facade_1.CommandStrategy(reg => (0, characters_1.registerCharacterInformation)(reg, session)))
             .useStrategy(new catalog_1.CatalogInformationStrategy(cli, index, session, new catalog_1.CharacterProfileRenderer(imageBase)))

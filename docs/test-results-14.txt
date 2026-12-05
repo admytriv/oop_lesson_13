@@ -1,0 +1,894 @@
+
+> oop-practical-14@1.1.0 test
+> npm run build && node --test tests/*.test.cjs
+
+
+> oop-practical-14@1.1.0 build
+> tsc -p tsconfig.json
+
+TAP version 13
+# Subtest: Strategy delegates to an injected algorithm with the original objects
+ok 1 - Strategy delegates to an injected algorithm with the original objects
+  ---
+  duration_ms: 2.578937
+  type: 'test'
+  ...
+# Subtest: Strategy retains the callable ability and hides its implementation from JSON
+ok 2 - Strategy retains the callable ability and hides its implementation from JSON
+  ---
+  duration_ms: 0.428239
+  type: 'test'
+  ...
+# Subtest: Strategy selects each concrete algorithm at construction
+ok 3 - Strategy selects each concrete algorithm at construction
+  ---
+  duration_ms: 0.370944
+  type: 'test'
+  ...
+# Subtest: Strategy retains all four original results and turn semantics
+ok 4 - Strategy retains all four original results and turn semantics
+  ---
+  duration_ms: 0.597988
+  type: 'test'
+  ...
+# Subtest: Command encapsulates parameters and can execute later
+ok 5 - Command encapsulates parameters and can execute later
+  ---
+  duration_ms: 0.923085
+  type: 'test'
+  ...
+# Subtest: Command preparation validates before execution and propagates errors
+ok 6 - Command preparation validates before execution and propagates errors
+  ---
+  duration_ms: 0.81735
+  type: 'test'
+  ...
+# Subtest: Visitor dispatches all node types without a type switch in the caller
+ok 7 - Visitor dispatches all node types without a type switch in the caller
+  ---
+  duration_ms: 1.063923
+  type: 'test'
+  ...
+# Subtest: Visitor conversion preserves source order and creates independent nodes
+ok 8 - Visitor conversion preserves source order and creates independent nodes
+  ---
+  duration_ms: 1.564077
+  type: 'test'
+  ...
+# Subtest: Iterator exposes depth and ancestors in deterministic pre-order
+ok 9 - Iterator exposes depth and ancestors in deterministic pre-order
+  ---
+  duration_ms: 0.760166
+  type: 'test'
+  ...
+# Subtest: Iterator supports independent cursors, repeated traversal and early termination
+ok 10 - Iterator supports independent cursors, repeated traversal and early termination
+  ---
+  duration_ms: 0.659529
+  type: 'test'
+  ...
+# Subtest: Iterator supports CLI paths and subtree output with the same identifiers
+ok 11 - Iterator supports CLI paths and subtree output with the same identifiers
+  ---
+  duration_ms: 1.196592
+  type: 'test'
+  ...
+# Subtest: Integration: Command, Strategy and persistence retain game and report after reload
+ok 12 - Integration: Command, Strategy and persistence retain game and report after reload
+  ---
+  duration_ms: 3.255961
+  type: 'test'
+  ...
+# Subtest: API mapper normalizes biography and snake_case keys
+ok 13 - API mapper normalizes biography and snake_case keys
+  ---
+  duration_ms: 0.897358
+  type: 'test'
+  ...
+# Subtest: Talent kinds, unlocks, upgrades and constellations are structured
+ok 14 - Talent kinds, unlocks, upgrades and constellations are structured
+  ---
+  duration_ms: 0.645287
+  type: 'test'
+  ...
+# Subtest: Missing and null optional API data are tolerated without invented facts
+ok 15 - Missing and null optional API data are tolerated without invented facts
+  ---
+  duration_ms: 0.169008
+  type: 'test'
+  ...
+# Subtest: Invalid required fields or identifier are rejected
+ok 16 - Invalid required fields or identifier are rejected
+  ---
+  duration_ms: 0.538561
+  type: 'test'
+  ...
+# Subtest: Malformed nested arrays and typed fields fail explicitly
+ok 17 - Malformed nested arrays and typed fields fail explicitly
+  ---
+  duration_ms: 0.276586
+  type: 'test'
+  ...
+# Subtest: Immutable profiles do not share mutable nested API objects
+ok 18 - Immutable profiles do not share mutable nested API objects
+  ---
+  duration_ms: 0.338957
+  type: 'test'
+  ...
+# Subtest: Old lesson-13 save shape stays readable
+ok 19 - Old lesson-13 save shape stays readable
+  ---
+  duration_ms: 0.249146
+  type: 'test'
+  ...
+# Subtest: Enriched profile survives actual session snapshot and restore
+ok 20 - Enriched profile survives actual session snapshot and restore
+  ---
+  duration_ms: 1.564567
+  type: 'test'
+  ...
+# Subtest: Pure filtering supports name, title, ID, element, weapon and rarity
+ok 21 - Pure filtering supports name, title, ID, element, weapon and rarity
+  ---
+  duration_ms: 6.972378
+  type: 'test'
+  ...
+# Subtest: Core service exposes typed details and cached unique index to any UI
+ok 22 - Core service exposes typed details and cached unique index to any UI
+  ---
+  duration_ms: 0.763431
+  type: 'test'
+  ...
+# Subtest: Invalid browse query does not start I/O; error does not become empty result
+ok 23 - Invalid browse query does not start I/O; error does not become empty result
+  ---
+  duration_ms: 0.527574
+  type: 'test'
+  ...
+# Subtest: Browse bounds concurrent remote requests to four
+ok 24 - Browse bounds concurrent remote requests to four
+  ---
+  duration_ms: 9.413592
+  type: 'test'
+  ...
+# Subtest: GUI card and detail models are JSON-serializable and use configurable image base
+ok 25 - GUI card and detail models are JSON-serializable and use configurable image base
+  ---
+  duration_ms: 0.384614
+  type: 'test'
+  ...
+# Subtest: End-to-end HTTP JSON decoding, core query, GUI mapping and CLI presentation
+ok 26 - End-to-end HTTP JSON decoding, core query, GUI mapping and CLI presentation
+  ---
+  duration_ms: 61.160195
+  type: 'test'
+  ...
+# Subtest: tokenization supports quotes, spaces, escapes and empty strings
+ok 27 - tokenization supports quotes, spaces, escapes and empty strings
+  ---
+  duration_ms: 1.51166
+  type: 'test'
+  ...
+# Subtest: parser supports options in any order, flags, equals, short form, and --
+ok 28 - parser supports options in any order, flags, equals, short form, and --
+  ---
+  duration_ms: 0.475158
+  type: 'test'
+  ...
+# Subtest: startup mode accepts either flag or no flag and rejects conflicts
+ok 29 - startup mode accepts either flag or no flag and rejects conflicts
+  ---
+  duration_ms: 0.260112
+  type: 'test'
+  ...
+# Subtest: command registration is extensible and rejects duplicate/unknown commands
+ok 30 - command registration is extensible and rejects duplicate/unknown commands
+  ---
+  duration_ms: 0.455849
+  type: 'test'
+  ...
+# Subtest: text creates all node types and navigates by name, ID and relative path
+ok 31 - text creates all node types and navigates by name, ID and relative path
+  ---
+  duration_ms: 2.205879
+  type: 'test'
+  ...
+# Subtest: text deletion confirms, moves to parent, protects root and removes subtree IDs
+ok 32 - text deletion confirms, moves to parent, protects root and removes subtree IDs
+  ---
+  duration_ms: 0.868314
+  type: 'test'
+  ...
+# Subtest: new node types can be registered without modifying interpreter or factory
+ok 33 - new node types can be registered without modifying interpreter or factory
+  ---
+  duration_ms: 0.349674
+  type: 'test'
+  ...
+# Subtest: characters create, equip, attack, heal, use ability by alias and list owners
+ok 34 - characters create, equip, attack, heal, use ability by alias and list owners
+  ---
+  duration_ms: 3.529323
+  type: 'test'
+  ...
+# Subtest: character IDs disambiguate duplicate names and unknown abilities are rejected
+ok 35 - character IDs disambiguate duplicate names and unknown abilities are rejected
+  ---
+  duration_ms: 0.656775
+  type: 'test'
+  ...
+# Subtest: real process supports startup selection, prompt, error recovery and EOF
+ok 36 - real process supports startup selection, prompt, error recovery and EOF
+  ---
+  duration_ms: 114.776947
+  type: 'test'
+  ...
+# Subtest: Facade installs independent command strategies and delegates quoted arguments
+ok 37 - Facade installs independent command strategies and delegates quoted arguments
+  ---
+  duration_ms: 1.62767
+  type: 'test'
+  ...
+# Subtest: Facade renderer can be replaced independently of command dispatcher
+ok 38 - Facade renderer can be replaced independently of command dispatcher
+  ---
+  duration_ms: 0.764603
+  type: 'test'
+  ...
+# Subtest: Registry rejects duplicate command and invalid option
+ok 39 - Registry rejects duplicate command and invalid option
+  ---
+  duration_ms: 0.697414
+  type: 'test'
+  ...
+# Subtest: Refresh lists every unique remote ID, cached list avoids a second request
+ok 40 - Refresh lists every unique remote ID, cached list avoids a second request
+  ---
+  duration_ms: 2.101415
+  type: 'test'
+  ...
+# Subtest: Index sorts and deduplicates; failed update preserves previous index
+ok 41 - Index sorts and deduplicates; failed update preserves previous index
+  ---
+  duration_ms: 0.25868
+  type: 'test'
+  ...
+# Subtest: Remote profile shows name, rarity, description, talent and configurable image URL
+ok 42 - Remote profile shows name, rarity, description, talent and configurable image URL
+  ---
+  duration_ms: 2.096379
+  type: 'test'
+  ...
+# Subtest: Show rejects missing or invalid ID and remote HTTP failure
+ok 43 - Show rejects missing or invalid ID and remote HTTP failure
+  ---
+  duration_ms: 0.508367
+  type: 'test'
+  ...
+# Subtest: Custom character dialog, local catalog and real bundled graphics
+ok 44 - Custom character dialog, local catalog and real bundled graphics
+  ---
+  duration_ms: 1.631135
+  type: 'test'
+  ...
+# Subtest: Import profile, save and reload across CLI instances retain image and user data
+ok 45 - Import profile, save and reload across CLI instances retain image and user data
+  ---
+  duration_ms: 4.146798
+  type: 'test'
+  ...
+# Subtest: Failed dialog leaves local catalog unchanged
+ok 46 - Failed dialog leaves local catalog unchanged
+  ---
+  duration_ms: 0.551259
+  type: 'test'
+  ...
+# Subtest: Mode isolation: text still works and does not expose catalog commands
+ok 47 - Mode isolation: text still works and does not expose catalog commands
+  ---
+  duration_ms: 0.747538
+  type: 'test'
+  ...
+# Subtest: Real CLI over HTTP fixture and file persistence across processes
+ok 48 - Real CLI over HTTP fixture and file persistence across processes
+  ---
+  duration_ms: 216.535254
+  type: 'test'
+  ...
+# Subtest: Abstract Factory creates all five matching Markdown and HTML products
+ok 49 - Abstract Factory creates all five matching Markdown and HTML products
+  ---
+  duration_ms: 1.354368
+  type: 'test'
+  ...
+# Subtest: Builder constructs the same nested document with two product families
+ok 50 - Builder constructs the same nested document with two product families
+  ---
+  duration_ms: 1.070762
+  type: 'test'
+  ...
+# Subtest: Builder delegates creation to an injected factory rather than concrete constructors
+ok 51 - Builder delegates creation to an injected factory rather than concrete constructors
+  ---
+  duration_ms: 0.29279
+  type: 'test'
+  ...
+# Subtest: Independent builders each own a different document root
+ok 52 - Independent builders each own a different document root
+  ---
+  duration_ms: 0.131913
+  type: 'test'
+  ...
+# Subtest: Builder preserves parent navigation and rejects invalid heading nesting
+ok 53 - Builder preserves parent navigation and rejects invalid heading nesting
+  ---
+  duration_ms: 0.486184
+  type: 'test'
+  ...
+# Subtest: HTML products escape text and attributes and reject executable URL schemes
+ok 54 - HTML products escape text and attributes and reject executable URL schemes
+  ---
+  duration_ms: 0.267993
+  type: 'test'
+  ...
+# Subtest: Converting a document copies all built-in nodes without changing source
+ok 55 - Converting a document copies all built-in nodes without changing source
+  ---
+  duration_ms: 0.557509
+  type: 'test'
+  ...
+# Subtest: Conversion refuses unsupported custom nodes rather than silently dropping data
+ok 56 - Conversion refuses unsupported custom nodes rather than silently dropping data
+  ---
+  duration_ms: 0.181226
+  type: 'test'
+  ...
+# Subtest: CLI export supports both families and leaves navigation and saved data unchanged
+ok 57 - CLI export supports both families and leaves navigation and saved data unchanged
+  ---
+  duration_ms: 0.979388
+  type: 'test'
+  ...
+# Subtest: CLI registry exposes export and handles format errors
+ok 58 - CLI registry exposes export and handles format errors
+  ---
+  duration_ms: 1.274471
+  type: 'test'
+  ...
+# Subtest: repository isolates modes, lists metadata, overwrites and deletes by name
+ok 59 - repository isolates modes, lists metadata, overwrites and deletes by name
+  ---
+  duration_ms: 2.454844
+  type: 'test'
+  ...
+# Subtest: text round trip preserves nested tree, all leaf types, current path and ID counter
+ok 60 - text round trip preserves nested tree, all leaf types, current path and ID counter
+  ---
+  duration_ms: 3.938433
+  type: 'test'
+  ...
+# Subtest: character round trip preserves shared references, bonuses, abilities, aliases, HP and turns
+ok 61 - character round trip preserves shared references, bonuses, abilities, aliases, HP and turns
+  ---
+  duration_ms: 4.412028
+  type: 'test'
+  ...
+# Subtest: inactive and guarding character state restores without replaying actions
+ok 62 - inactive and guarding character state restores without replaying actions
+  ---
+  duration_ms: 0.178653
+  type: 'test'
+  ...
+# Subtest: invalid document load is atomic and preserves the active session
+ok 63 - invalid document load is atomic and preserves the active session
+  ---
+  duration_ms: 0.572981
+  type: 'test'
+  ...
+# Subtest: invalid game references do not replace existing state
+ok 64 - invalid game references do not replace existing state
+  ---
+  duration_ms: 0.344426
+  type: 'test'
+  ...
+# Subtest: corrupt or unsupported repository is not silently overwritten
+ok 65 - corrupt or unsupported repository is not silently overwritten
+  ---
+  duration_ms: 1.514985
+  type: 'test'
+  ...
+# Subtest: DTOs are snapshots and output is replaceable
+ok 66 - DTOs are snapshots and output is replaceable
+  ---
+  duration_ms: 0.203869
+  type: 'test'
+  ...
+# Subtest: CLI saves and reloads across real Node processes in both modes
+ok 67 - CLI saves and reloads across real Node processes in both modes
+  ---
+  duration_ms: 231.180854
+  type: 'test'
+  ...
+# Subtest: delete-save requires confirmation and saves lists only active mode
+ok 68 - delete-save requires confirmation and saves lists only active mode
+  ---
+  duration_ms: 0.787266
+  type: 'test'
+  ...
+# Subtest: custom unsupported text nodes fail explicitly rather than lose data
+ok 69 - custom unsupported text nodes fail explicitly rather than lose data
+  ---
+  duration_ms: 0.588043
+  type: 'test'
+  ...
+# Subtest: Game coordinates actions without changing their results
+ok 70 - Game coordinates actions without changing their results
+  ---
+  duration_ms: 1.194935
+  type: 'test'
+  ...
+# Subtest: Game rejects foreign participants and does not count failed actions
+ok 71 - Game rejects foreign participants and does not count failed actions
+  ---
+  duration_ms: 0.377113
+  type: 'test'
+  ...
+# Subtest: Stats and item bonuses cannot be modified through external references
+ok 72 - Stats and item bonuses cannot be modified through external references
+  ---
+  duration_ms: 0.201286
+  type: 'test'
+  ...
+# Subtest: Character copies initial statistics and ability list; intrinsic ability wins
+ok 73 - Character copies initial statistics and ability list; intrinsic ability wins
+  ---
+  duration_ms: 0.380078
+  type: 'test'
+  ...
+# Subtest: Regression: text demo matches practical 5 output
+ok 74 - Regression: text demo matches practical 5 output
+  ---
+  duration_ms: 45.337351
+  type: 'test'
+  ...
+# Subtest: Regression: game demo matches practical 5 output
+ok 75 - Regression: game demo matches practical 5 output
+  ---
+  duration_ms: 36.697535
+  type: 'test'
+  ...
+# Subtest: Regression: factory demo matches practical 5 output
+ok 76 - Regression: factory demo matches practical 5 output
+  ---
+  duration_ms: 37.080257
+  type: 'test'
+  ...
+# Subtest: Infra ConsoleLogger sends message to console exactly once
+ok 77 - Infra ConsoleLogger sends message to console exactly once
+  ---
+  duration_ms: 1.740495
+  type: 'test'
+  ...
+# Subtest: renders all four kinds of text elements
+ok 78 - renders all four kinds of text elements
+  ---
+  duration_ms: 0.984035
+  type: 'test'
+  ...
+# Subtest: contents includes only headings with indentation
+ok 79 - contents includes only headings with indentation
+  ---
+  duration_ms: 0.403312
+  type: 'test'
+  ...
+# Subtest: moves and removes elements
+ok 80 - moves and removes elements
+  ---
+  duration_ms: 0.341641
+  type: 'test'
+  ...
+# Subtest: invalid indices and heading levels are rejected
+ok 81 - invalid indices and heading levels are rejected
+  ---
+  duration_ms: 0.352958
+  type: 'test'
+  ...
+# Subtest: armor and one-use defense affect game health
+ok 82 - armor and one-use defense affect game health
+  ---
+  duration_ms: 0.426096
+  type: 'test'
+  ...
+# Subtest: healing is limited by maximum health
+ok 83 - healing is limited by maximum health
+  ---
+  duration_ms: 0.157171
+  type: 'test'
+  ...
+# Subtest: equipment modifies all statistics and prevents duplicates
+ok 84 - equipment modifies all statistics and prevents duplicates
+  ---
+  duration_ms: 1.040268
+  type: 'test'
+  ...
+# Subtest: unique abilities and equipment-granted abilities work
+ok 85 - unique abilities and equipment-granted abilities work
+  ---
+  duration_ms: 0.253843
+  type: 'test'
+  ...
+# Subtest: zero health is bounded and inactive character cannot act
+ok 86 - zero health is bounded and inactive character cannot act
+  ---
+  duration_ms: 0.41542
+  type: 'test'
+  ...
+# Subtest: remote lists and details use documented endpoints
+ok 87 - remote lists and details use documented endpoints
+  ---
+  duration_ms: 2.226779
+  type: 'test'
+  ...
+# Subtest: HTTP failure and invalid IDs are rejected
+ok 88 - HTTP failure and invalid IDs are rejected
+  ---
+  duration_ms: 0.469679
+  type: 'test'
+  ...
+# Subtest: import, equip, structured report and save roundtrip
+ok 89 - import, equip, structured report and save roundtrip
+  ---
+  duration_ms: 2.50668
+  type: 'test'
+  ...
+# Subtest: commands use injected remote service and old persistence
+ok 90 - commands use injected remote service and old persistence
+  ---
+  duration_ms: 2.861812
+  type: 'test'
+  ...
+# Subtest: native fetch communicates with a real local HTTP server
+ok 91 - native fetch communicates with a real local HTTP server
+  ---
+  duration_ms: 45.737878
+  type: 'test'
+  ...
+# Subtest: malformed remote data is rejected before import
+ok 92 - malformed remote data is rejected before import
+  ---
+  duration_ms: 0.259762
+  type: 'test'
+  ...
+# Subtest: network rejection propagates to the CLI without creating a character
+ok 93 - network rejection propagates to the CLI without creating a character
+  ---
+  duration_ms: 0.479855
+  type: 'test'
+  ...
+# Subtest: containers and leaves implement common rendering contract
+ok 94 - containers and leaves implement common rendering contract
+  ---
+  duration_ms: 1.241643
+  type: 'test'
+  ...
+# Subtest: factory builds nested sections and up returns to the parent
+ok 95 - factory builds nested sections and up returns to the parent
+  ---
+  duration_ms: 0.474597
+  type: 'test'
+  ...
+# Subtest: factory supports link, image and empty paragraph at root
+ok 96 - factory supports link, image and empty paragraph at root
+  ---
+  duration_ms: 0.237959
+  type: 'test'
+  ...
+# Subtest: root navigation permits siblings and explicit heading levels
+ok 97 - root navigation permits siblings and explicit heading levels
+  ---
+  duration_ms: 0.258259
+  type: 'test'
+  ...
+# Subtest: factory rejects invalid levels without changing the tree
+ok 98 - factory rejects invalid levels without changing the tree
+  ---
+  duration_ms: 0.370985
+  type: 'test'
+  ...
+# Subtest: container protects its collection and rejects cycles
+ok 99 - container protects its collection and rejects cycles
+  ---
+  duration_ms: 0.21792
+  type: 'test'
+  ...
+# Subtest: polymorphic rendering accepts an additional node without container changes
+ok 100 - polymorphic rendering accepts an additional node without container changes
+  ---
+  duration_ms: 0.228256
+  type: 'test'
+  ...
+# Subtest: CLI registry dispatches request and IO to registered handler
+ok 101 - CLI registry dispatches request and IO to registered handler
+  ---
+  duration_ms: 2.214101
+  type: 'test'
+  ...
+# Subtest: CLI validation rejects commands before invoking handler
+ok 102 - CLI validation rejects commands before invoking handler
+  ---
+  duration_ms: 0.468598
+  type: 'test'
+  ...
+# Subtest: CLI parser supports short options, negative positional values and delimiter
+ok 103 - CLI parser supports short options, negative positional values and delimiter
+  ---
+  duration_ms: 0.176349
+  type: 'test'
+  ...
+# Subtest: CLI helpers reject blank or invalid inputs
+ok 104 - CLI helpers reject blank or invalid inputs
+  ---
+  duration_ms: 0.468998
+  type: 'test'
+  ...
+# Subtest: CLI save uses session snapshot and repository mocks
+ok 105 - CLI save uses session snapshot and repository mocks
+  ---
+  duration_ms: 0.560142
+  type: 'test'
+  ...
+# Subtest: CLI load restores returned data, while failing load never restores
+ok 106 - CLI load restores returned data, while failing load never restores
+  ---
+  duration_ms: 0.638808
+  type: 'test'
+  ...
+# Subtest: CLI deletion cancellation does not touch repository
+ok 107 - CLI deletion cancellation does not touch repository
+  ---
+  duration_ms: 0.378726
+  type: 'test'
+  ...
+# Subtest: CLI confirmed deletion calls repository with correct mode and name
+ok 108 - CLI confirmed deletion calls repository with correct mode and name
+  ---
+  duration_ms: 0.268965
+  type: 'test'
+  ...
+# Subtest: CLI text dialogue can be tested without a terminal using stub answers
+ok 109 - CLI text dialogue can be tested without a terminal using stub answers
+  ---
+  duration_ms: 1.025266
+  type: 'test'
+  ...
+# Subtest: Core formatText: untitled root
+ok 110 - Core formatText: untitled root
+  ---
+  duration_ms: 1.18506
+  type: 'test'
+  ...
+# Subtest: Core formatText: empty titled root
+ok 111 - Core formatText: empty titled root
+  ---
+  duration_ms: 0.133466
+  type: 'test'
+  ...
+# Subtest: Core formatText: titled root
+ok 112 - Core formatText: titled root
+  ---
+  duration_ms: 0.185503
+  type: 'test'
+  ...
+# Subtest: Core formatText: empty heading
+ok 113 - Core formatText: empty heading
+  ---
+  duration_ms: 0.074149
+  type: 'test'
+  ...
+# Subtest: Core formatText: heading with body
+ok 114 - Core formatText: heading with body
+  ---
+  duration_ms: 0.117953
+  type: 'test'
+  ...
+# Subtest: Core formatText: empty paragraph
+ok 115 - Core formatText: empty paragraph
+  ---
+  duration_ms: 0.098935
+  type: 'test'
+  ...
+# Subtest: Core formatText: link
+ok 116 - Core formatText: link
+  ---
+  duration_ms: 1.043783
+  type: 'test'
+  ...
+# Subtest: Core formatText: image
+ok 117 - Core formatText: image
+  ---
+  duration_ms: 0.065486
+  type: 'test'
+  ...
+# Subtest: Core summary uses only public model data
+ok 118 - Core summary uses only public model data
+  ---
+  duration_ms: 0.265791
+  type: 'test'
+  ...
+# Subtest: Characters: armor fully absorbs a weak attack
+ok 119 - Characters: armor fully absorbs a weak attack
+  ---
+  duration_ms: 0.53057
+  type: 'test'
+  ...
+# Subtest: Characters: invalid numeric inputs leave state unchanged
+ok 120 - Characters: invalid numeric inputs leave state unchanged
+  ---
+  duration_ms: 0.584548
+  type: 'test'
+  ...
+# Subtest: Characters: ability delegates to supplied mock exactly once
+ok 121 - Characters: ability delegates to supplied mock exactly once
+  ---
+  duration_ms: 0.976014
+  type: 'test'
+  ...
+# Subtest: Characters: duplicate learning and inactive actors are rejected
+ok 122 - Characters: duplicate learning and inactive actors are rejected
+  ---
+  duration_ms: 0.283947
+  type: 'test'
+  ...
+# Subtest: Characters: failed ability does not increment the turn
+ok 123 - Characters: failed ability does not increment the turn
+  ---
+  duration_ms: 0.208556
+  type: 'test'
+  ...
+# Subtest: Characters: game registers participant and heals through public API
+ok 124 - Characters: game registers participant and heals through public API
+  ---
+  duration_ms: 0.134768
+  type: 'test'
+  ...
+# Subtest: Characters: declarative ability round trip is independent of input object
+ok 125 - Characters: declarative ability round trip is independent of input object
+  ---
+  duration_ms: 0.225261
+  type: 'test'
+  ...
+# Subtest: Characters: invalid or unsupported ability definitions fail explicitly
+ok 126 - Characters: invalid or unsupported ability definitions fail explicitly
+  ---
+  duration_ms: 0.139254
+  type: 'test'
+  ...
+# Subtest: Text: navigation rejects detached paths without changing current node
+ok 127 - Text: navigation rejects detached paths without changing current node
+  ---
+  duration_ms: 0.411995
+  type: 'test'
+  ...
+# Subtest: Text: render uses each node contract once in order
+ok 128 - Text: render uses each node contract once in order
+  ---
+  duration_ms: 0.159624
+  type: 'test'
+  ...
+# Subtest: Text: path snapshots cannot mutate factory navigation
+ok 129 - Text: path snapshots cannot mutate factory navigation
+  ---
+  duration_ms: 0.145524
+  type: 'test'
+  ...
+# Subtest: Data validation: object accepts correct data and rejects invalid values
+ok 130 - Data validation: object accepts correct data and rejects invalid values
+  ---
+  duration_ms: 1.183798
+  type: 'test'
+  ...
+# Subtest: Data validation: string accepts correct data and rejects invalid values
+ok 131 - Data validation: string accepts correct data and rejects invalid values
+  ---
+  duration_ms: 0.200915
+  type: 'test'
+  ...
+# Subtest: Data validation: integer accepts correct data and rejects invalid values
+ok 132 - Data validation: integer accepts correct data and rejects invalid values
+  ---
+  duration_ms: 0.148258
+  type: 'test'
+  ...
+# Subtest: Data validation: finite accepts correct data and rejects invalid values
+ok 133 - Data validation: finite accepts correct data and rejects invalid values
+  ---
+  duration_ms: 0.10858
+  type: 'test'
+  ...
+# Subtest: Data validation: array accepts correct data and rejects invalid values
+ok 134 - Data validation: array accepts correct data and rejects invalid values
+  ---
+  duration_ms: 0.155318
+  type: 'test'
+  ...
+# Subtest: Data validation: bool accepts correct data and rejects invalid values
+ok 135 - Data validation: bool accepts correct data and rejects invalid values
+  ---
+  duration_ms: 0.090853
+  type: 'test'
+  ...
+# Subtest: Data validation: id accepts correct data and rejects invalid values
+ok 136 - Data validation: id accepts correct data and rejects invalid values
+  ---
+  duration_ms: 0.284017
+  type: 'test'
+  ...
+# Subtest: Data repository writes serializable data to fake storage with injected clock
+ok 137 - Data repository writes serializable data to fake storage with injected clock
+  ---
+  duration_ms: 1.441416
+  type: 'test'
+  ...
+# Subtest: Data repository propagates storage failure and calls write once
+ok 138 - Data repository propagates storage failure and calls write once
+  ---
+  duration_ms: 0.924358
+  type: 'test'
+  ...
+# Subtest: Data repository does not write for rejected save or missing deletion
+ok 139 - Data repository does not write for rejected save or missing deletion
+  ---
+  duration_ms: 0.395491
+  type: 'test'
+  ...
+# Subtest: Data repository rejects duplicate or invalid records
+ok 140 - Data repository rejects duplicate or invalid records
+  ---
+  duration_ms: 0.311517
+  type: 'test'
+  ...
+# Subtest: Data character mapper validates effect and bonus models
+ok 141 - Data character mapper validates effect and bonus models
+  ---
+  duration_ms: 0.286731
+  type: 'test'
+  ...
+# Subtest: Data text mapper round trips all supported model variants
+ok 142 - Data text mapper round trips all supported model variants
+  ---
+  duration_ms: 0.329103
+  type: 'test'
+  ...
+# Subtest: Data text mapper rejects illegal roots and unknown types
+ok 143 - Data text mapper rejects illegal roots and unknown types
+  ---
+  duration_ms: 0.143711
+  type: 'test'
+  ...
+# Subtest: Infra display uses injected output and renders exactly once
+ok 144 - Infra display uses injected output and renders exactly once
+  ---
+  duration_ms: 0.257127
+  type: 'test'
+  ...
+# Subtest: Infra DTO captures a snapshot and does not rerender source
+ok 145 - Infra DTO captures a snapshot and does not rerender source
+  ---
+  duration_ms: 0.130802
+  type: 'test'
+  ...
+# Subtest: Infra terminal adapter handles prompts, output and end of input
+ok 146 - Infra terminal adapter handles prompts, output and end of input
+  ---
+  duration_ms: 2.454063
+  type: 'test'
+  ...
+1..146
+# tests 146
+# suites 0
+# pass 146
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 682.311501

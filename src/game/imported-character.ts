@@ -1,4 +1,4 @@
-import type { CharacterProfile, WeaponProfile } from '../core/remote-models';
+import { immutableProfile, type CharacterProfile, type WeaponProfile } from '../core/remote-models';
 import { Character } from './character';
 import { createAbility } from './ability-definition';
 import { Item } from './item';
@@ -8,7 +8,7 @@ export class ImportedCharacter extends Character {
     public constructor(profile: CharacterProfile) {
         const talents = [...new Map(profile.talents.map(t => [t.name, t])).values()];
         super(profile.name, { maxHealth: 60 + profile.rarity * 10, armor: profile.rarity * 2, attack: 8 + profile.rarity * 3 }, talents.map(t => createAbility({ name: t.name, kind: 'attack', amount: 10 + profile.rarity * 3 })));
-        this.profile = Object.freeze({ ...profile, talents: Object.freeze(profile.talents.map(t => Object.freeze({...t}))) });
+        this.profile = immutableProfile(profile);
     }
 }
 export function importedItem(profile: WeaponProfile): Item {

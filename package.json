@@ -1,6 +1,6 @@
 {
-  "name": "oop-practical-13",
-  "version": "1.0.0",
+  "name": "oop-practical-14",
+  "version": "1.1.0",
   "private": true,
   "scripts": {
     "build": "tsc -p tsconfig.json",
@@ -15,7 +15,9 @@
     "demo:patterns": "node dist/cli/patterns-demo.js",
     "test:patterns": "npm run build && node --test tests/creational-patterns.test.cjs",
     "test:behavioral": "npm run build && node --test tests/behavioral-patterns.test.cjs",
-    "test:cli13": "npm run build && node --test tests/cli13.test.cjs"
+    "test:cli13": "npm run build && node --test tests/cli13.test.cjs",
+    "test:catalog14": "npm run build && node --test tests/catalog14.test.cjs",
+    "demo:catalog14": "node tests/fixtures/catalog14-server.cjs"
   },
   "devDependencies": {
     "typescript": "5.8.3"

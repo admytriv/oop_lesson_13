@@ -8,7 +8,8 @@ import { CommandRegistry, parse } from './command';
 import { CharacterSession, registerCharacterActions, registerCharacterInformation } from './commands/characters';
 import { TextSession, registerText } from './commands/text';
 import { CLI, CommandStrategy } from './facade';
-import { CatalogIndex, CatalogInformationStrategy, CatalogInfrastructureStrategy, CharacterProfileRenderer } from './commands/catalog';
+import { CharacterCatalogService } from '../core/character-catalog';
+import { CatalogInformationStrategy, CatalogInfrastructureStrategy, CharacterProfileRenderer } from './commands/catalog';
 export type Mode = 'text' | 'chars';
 export function startupMode(args: readonly string[]): Mode | undefined {
     const req = parse(['program', ...args], ['text','chars']);
@@ -21,7 +22,7 @@ function configure(mode: Mode, cli: CLI, repository: Repository, catalog: Remote
         cli.useStrategy(new CommandStrategy(reg => registerText(reg, session)))
            .useStrategy(new CommandStrategy(reg => registerPersistence(reg, mode, session, repository)));
     } else {
-        const session = new CharacterSession(), index = new CatalogIndex(catalog);
+        const session = new CharacterSession(), index = new CharacterCatalogService(catalog);
         cli.useStrategy(new CommandStrategy(reg => registerCharacterActions(reg, session)))
            .useStrategy(new CommandStrategy(reg => registerCharacterInformation(reg, session)))
            .useStrategy(new CatalogInformationStrategy(cli, index, session, new CharacterProfileRenderer(imageBase)))

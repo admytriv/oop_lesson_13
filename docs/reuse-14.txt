@@ -1,0 +1,14 @@
+All 13 existing test files are byte-identical to the lesson 13 archive.
+tests/behavioral-patterns.test.cjs
+tests/cli.test.cjs
+tests/cli13.test.cjs
+tests/creational-patterns.test.cjs
+tests/persistence.test.cjs
+tests/refactoring.test.cjs
+tests/regression-demo.test.cjs
+tests/systems.test.cjs
+tests/tdd-remote.test.cjs
+tests/text-factory.test.cjs
+tests/unit-cli.test.cjs
+tests/unit-core.test.cjs
+tests/unit-data-infra.test.cjs
