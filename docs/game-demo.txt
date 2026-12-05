@@ -1,0 +1,17 @@
+=== INITIAL CHARACTER STATS ===
+Aster: HP 100/100, armor 8, attack 20
+Luna: HP 85/85, armor 3, attack 14
+
+=== GAME SIMULATION ===
+Aster equips Training Gear.
+Luna equips Silver Charm.
+Luna prepares a defense.
+Aster attacks Luna: 10 game damage.
+Luna attacks Aster: 6 game damage.
+Aster uses Power Strike: 28 game damage.
+Luna uses Restoration on Luna: +25 HP.
+Luna uses Renewal: +6 HP.
+
+=== FINAL CHARACTER STATS ===
+Aster: HP 110/110, armor 8, attack 25
+Luna: HP 72/85, armor 5, attack 14

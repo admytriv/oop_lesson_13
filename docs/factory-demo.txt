@@ -1,0 +1,24 @@
+# Test Document
+
+Some thoughts...
+
+# Top:
+
+This is a line.
+
+This is another line.
+
+## Inner:
+
+This is an inner line.
+
+[TypeScript handbook](https://www.typescriptlang.org/docs/)
+
+![TypeScript illustration](assets/typescript.svg)
+
+Some closure...
+
+=== TABLE OF CONTENTS ===
+
+Top:
+  Inner:

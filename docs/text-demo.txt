@@ -1,0 +1,23 @@
+=== ARTICLE ===
+
+# A guide to learning TypeScript
+
+TypeScript adds static types to JavaScript.
+
+## Getting started
+
+Create a project and enable strict type checking.
+
+![TypeScript illustration](assets/typescript.svg)
+
+### Resources
+
+[Official handbook](https://www.typescriptlang.org/docs/)
+
+=== TABLE OF CONTENTS ===
+
+A guide to learning TypeScript
+  Getting started
+    Resources
+
+Operations demonstrated: add, remove, move and render.

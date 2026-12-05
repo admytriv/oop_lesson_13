@@ -1,0 +1,26 @@
+{
+  "name": "oop-practical-13",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "demo:text": "node dist/demo/text-demo.js",
+    "demo:game": "node dist/demo/game-demo.js",
+    "test": "npm run build && node --test tests/*.test.cjs",
+    "demo:factory": "node dist/cli/factory-demo.js",
+    "start": "node cli.cjs",
+    "test:coverage": "npm run build && node --test --experimental-test-coverage --test-coverage-include=\"dist/**/*.js\" --test-coverage-include=\"infra/*.cjs\" --test-coverage-include=cli.cjs tests/*.test.cjs",
+    "test:tdd": "npm run build && node --test tests/tdd-remote.test.cjs",
+    "demo:remote": "node tests/fixtures/remote-server.cjs",
+    "demo:patterns": "node dist/cli/patterns-demo.js",
+    "test:patterns": "npm run build && node --test tests/creational-patterns.test.cjs",
+    "test:behavioral": "npm run build && node --test tests/behavioral-patterns.test.cjs",
+    "test:cli13": "npm run build && node --test tests/cli13.test.cjs"
+  },
+  "devDependencies": {
+    "typescript": "5.8.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

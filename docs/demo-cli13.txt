@@ -1,0 +1,61 @@
+$ node cli.cjs --chars
+Input:
+refresh
+catalog
+show amber
+import-char amber
+create char
+Nova
+healer
+ls char
+show-local c2
+save my-catalog
+exit
+
+Output:
+Mode: chars. Type help for commands.
+> Remote characters: 1
+- amber
+> Remote characters: 1
+- amber
+> Name: Amber
+ID: amber
+Rarity: 4
+Element: Pyro
+Weapon: Bow
+Description: A fictional adventurer in this test fixture.
+Image: http://127.0.0.1:41535/characters/amber/icon
+Talent: Test talent — Illustrative game ability.
+Talent: Test passive — Illustrative passive.
+> Imported c1: Amber
+> Name: Type (warrior|healer): Created c2: Nova
+> [c1] Amber: HP 100/100, armor 8, attack 20
+[c2] Nova: HP 85/85, armor 3, attack 14
+> [c2] Nova: HP 85/85, armor 3, attack 14
+Type: Healer; active: true; items: none; abilities: a3:Restoration; aliases: none; game turns: 0
+Image: assets/healer.svg
+> Saved: my-catalog
+> $ node cli.cjs --chars
+Input:
+load my-catalog
+ls char
+show-local c1
+exit
+
+Output:
+Mode: chars. Type help for commands.
+> Loaded: my-catalog
+> [c1] Amber: HP 100/100, armor 8, attack 20
+[c2] Nova: HP 85/85, armor 3, attack 14
+> [c1] Amber: HP 100/100, armor 8, attack 20
+Type: ImportedCharacter; active: true; items: none; abilities: a1:Test talent, a2:Test passive; aliases: none; game turns: 0
+Name: Amber
+ID: amber
+Rarity: 4
+Element: Pyro
+Weapon: Bow
+Description: A fictional adventurer in this test fixture.
+Image: http://127.0.0.1:41535/characters/amber/icon
+Talent: Test talent — Illustrative game ability.
+Talent: Test passive — Illustrative passive.
+> Saved character count: 2
